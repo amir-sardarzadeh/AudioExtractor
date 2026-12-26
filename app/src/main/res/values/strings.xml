@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Audio Extractor</string>
+
+    <string name="empty_title">Turn a video into audio or text</string>
+    <string name="empty_body">Choose videos from your gallery and save their sound as MP3 or WAV, or what is said in them as a text file. Your videos stay as they are.</string>
+    <string name="choose_videos">Choose videos</string>
+    <string name="choose_more">Choose more videos</string>
+    <string name="add_videos">Add videos</string>
+
+    <string name="format_label">Format</string>
+    <string name="quality_label">MP3 quality (kbps)</string>
+    <string name="mp3_note">Higher numbers sound better and make bigger files.</string>
+    <string name="wav_note">Uncompressed, for editing. About 10 MB per minute.</string>
+
+    <plurals name="extract">
+        <item quantity="one">Extract audio</item>
+        <item quantity="other">Extract audio from %d videos</item>
+    </plurals>
+    <plurals name="transcribe">
+        <item quantity="one">Make transcript</item>
+        <item quantity="other">Make transcripts of %d videos</item>
+    </plurals>
+    <string name="cancel">Cancel</string>
+
+    <string name="language_label">Spoken language</string>
+    <string name="persian">Persian</string>
+    <string name="kurdish">Kurdish</string>
+    <string name="arabic">Arabic</string>
+    <string name="auto_language">Auto</string>
+    <string name="service_label">Speech to text by</string>
+    <string name="kurdish_note">Google lists Kurdish (Sorani) as supported. OpenAI doesn\'t say whether it is.</string>
+    <string name="smooth_label">Smooth out with GPT</string>
+    <string name="smooth_note">Fixes mistakes and fills in unclear parts. Takes a few minutes.</string>
+    <string name="transcript_note">Sent to and charged by: %1$s</string>
+
+    <string name="rename">Rename</string>
+    <string name="remove">Remove from list</string>
+    <string name="play">Play</string>
+    <string name="share">Share</string>
+    <string name="file_name">File name</string>
+    <string name="save">Save</string>
+    <string name="open">Open</string>
+    <string name="progress_percent">%1$s, %2$d%%</string>
+    <string name="stage_extracting">Extracting audio</string>
+    <string name="stage_preparing">Preparing the sound</string>
+    <string name="stage_transcribing">Turning speech into text</string>
+    <string name="stage_smoothing">Smoothing the text</string>
+    <string name="smoothing_wait">Smoothing the text. This can take several minutes.</string>
+    <string name="saved">Saved to %1$s</string>
+    <string name="saved_not_smoothed">Saved, but not smoothed. %1$s</string>
+    <string name="no_player">No app on this phone can open the file.</string>
+
+    <string name="error_no_audio">No sound that this phone can read was found in this video.</string>
+    <string name="error_unreadable">This video can\'t be opened. Try choosing it again.</string>
+    <string name="error_unsupported">This phone can\'t decode the sound in this video.</string>
+    <string name="error_too_long_for_wav">Too long for a WAV file. Use MP3 instead.</string>
+    <string name="error_cannot_save">The file couldn\'t be saved. Check your free storage.</string>
+
+    <string name="error_no_speech">No speech was found in this video.</string>
+    <string name="error_key_rejected">%1$s didn\'t accept your key. Check it in Settings.</string>
+    <string name="error_no_credit">Your %1$s account is out of credit or over its limit.</string>
+    <string name="error_connection">Couldn\'t reach %1$s. Check your internet connection.</string>
+    <string name="error_service">%1$s</string>
+    <string name="error_incomplete_answer">The model returned an incomplete text. Try again.</string>
+
+    <string name="settings">Transcript settings</string>
+    <string name="back">Back</string>
+    <string name="key_needed">Add your key first: %1$s</string>
+    <string name="openai_note">For speech to text and for smoothing. Create a key at platform.openai.com/api-keys.</string>
+    <string name="openai_key">OpenAI API key</string>
+    <string name="key_saved">Saved. Ends in %1$s</string>
+    <string name="key_none">None saved yet</string>
+    <string name="remove_key">Remove</string>
+    <string name="smoothing_model">Smoothing model</string>
+    <string name="smoothing_model_note">Always runs at the highest effort (max)</string>
+    <string name="google_note">Google\'s speech service with Kurdish doesn\'t accept plain API keys. It needs a service account key file (JSON) from console.cloud.google.com, with the role Cloud Speech Client.</string>
+    <string name="google_saved">Saved. Project: %1$s</string>
+    <string name="google_choose_file">Choose key file</string>
+    <string name="google_bad_file">That isn\'t a service account key file.</string>
+    <string name="keys_privacy">Keys are stored encrypted on this phone and sent only to the service they belong to.</string>
+
+    <string name="notification_channel">Extraction progress</string>
+    <string name="video_from_date">Video %1$s</string>
+</resources>
